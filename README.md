@@ -9,10 +9,16 @@ No touch gestures, no clutter: just your music library in a crisp pixel look, co
 ## Screenshots
 
 <p>
+  <img src="screenshots/nowplaying_dither.png" width="49%" alt="Now Playing with dithered cover (CLASSIC theme)">
+  <img src="screenshots/nowplaying_color.png" width="49%" alt="Now Playing with color cover (PAPER theme)">
+</p>
+<p>
   <img src="screenshots/artists.png" width="32%" alt="Artist list (CYBER theme)">
   <img src="screenshots/albums.png" width="32%" alt="Album list (SYNTH theme)">
   <img src="screenshots/settings.png" width="32%" alt="Settings (AMBER theme)">
 </p>
+
+<sub>Cover art in the screenshots is a placeholder.</sub>
 
 ## Download
 
