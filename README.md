@@ -6,6 +6,14 @@
 
 No touch gestures, no clutter: just your music library in a crisp pixel look, controlled entirely with the D-pad and a few buttons. One thumb is enough.
 
+## Screenshots
+
+<p>
+  <img src="screenshots/artists.png" width="32%" alt="Artist list (CYBER theme)">
+  <img src="screenshots/albums.png" width="32%" alt="Album list (SYNTH theme)">
+  <img src="screenshots/settings.png" width="32%" alt="Settings (AMBER theme)">
+</p>
+
 ## Download
 
 👉 **[Latest version](https://github.com/Jminter2K/pixtape-releases/releases/latest)**
