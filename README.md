@@ -58,7 +58,7 @@ If A and B are swapped on your device: **Settings → Swap A/B**.
 
 - **Requirements:** Android 8 or later. Made for 4:3 screens (e.g. 640 × 480, 1024 × 768 or higher). The layout scales to any resolution.
 - **Covers:** pixtape uses the cover embedded in your music files. If there is none, it looks for an image like `folder.jpg` in the album folder. For that, Android asks once for "All files access".
-- **Dual-screen handhelds (e.g. AYN Thor):** run pixtape on the screen that currently receives the button input, otherwise the D-pad controls the other screen.
+- **Volume:** If the volume does not change on your device (e.g. AYN Thor with pixtape on the second screen), set **Settings → Volume** to **APP**. pixtape then controls the volume itself.
 
 ## Credits
 
